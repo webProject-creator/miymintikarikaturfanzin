@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mizahi Dergi - 5. Sayı Çıktı!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Shadows+Into+Light&family=Story+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav_logo">
+            <a href="#">
+                <img src="logo.png" alt="logo"/>
+            </a>
+        </div>
+        <nav>
+            <!-- <div class="menu-ikon" id="menu-ac-kapa">
+              <i class="fa-solid fa-bars"></i> 
+            </div> -->
+            <ul class="nav-links">
+               <li><a href="#arsiv">Arşiv</a></li>
+               <li><a href="#taslaklar">Taslak</a></li>
+               <li><a href="#basvuru">Başvuru</a></li>
+               <li><a href="#satis">Satış Noktaları</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="hero">
+        <div class="kapak-container">
+            <div class="konusma-balonu">
+                <p>Sonunda çıktı be! Gözümüz yollarda kalmıştı...</p>
+            </div>
+            <div class="dergi-kapak">
+                <span class="sayi-no">SAYI: 5</span>
+                <img src="kapak5.png" alt="Mıymıntı Karikatür Dergisi 5. Sayı" width="300px" height="400px">
+            </div>
+        </div>
+        <div class="hero-text">
+            <h2>Mizahın <br><span>en uyuşuk</span><br> hali!!</h2>
+            <button class="incele-btn" onclick="window.open('https://www.shopier.com/miymintidergisi')">
+              Hemen Satın Al!
+            </button>
+        </div>
+    </main>
+    <section id="arsiv" class="arsiv-container">
+        <h2 class="arsiv-baslik">Mizahi Tozlu Raflar</h2>
+        <div class="dergi-izgara">
+            <div class="dergi-kart">
+                <div class="kart-icerik">
+                    <span class="etiket">Sayı: 1</span>
+                    <img src="kapak1.JPG" alt="1. Sayı">
+                    <button class="buton-incele" onclick="window.open('https://www.shopier.com/miymintidergisi')">Satın Al!</button>
+                </div>
+            </div>
+            <div class="dergi-kart">
+                <div class="kart-icerik">
+                    <span class="etiket">Sayı: 2</span>
+                    <img src="kapak2.PNG" alt="2. Sayı">
+                    <button class="buton-incele" onclick="window.open('https://www.shopier.com/miymintidergisi')">Satın Al!</button>
+                </div>
+            </div>
+            <div class="dergi-kart">
+                <div class="kart-icerik">
+                    <span class="etiket">Sayı: 3</span>
+                    <img src="3.JPG" alt="3. Sayı">
+                    <button class="buton-incele" onclick="window.open('https://www.shopier.com/miymintidergisi')">Satın Al!</button>
+                </div>
+            </div>
+            <div class="dergi-kart">
+                <div class="kart-icerik">
+                    <span class="etiket">Sayı: 4</span>
+                    <img src="kapak4.jpg" alt="4. Sayı">
+                    <button class="buton-incele" onclick="window.open('https://www.shopier.com/miymintidergisi')">Satın Al!</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="taslaklar" class="cop-kutusu">
+        <div class="cop-baslik">
+            <h2>Karalama Kağıdı</h2>
+            <p>Bize bir anı bırakın..</p>
+        </div>
+        <div class="karalama-container">
+                <canvas id="karalama-tuvali" width="350" height="450"></canvas>
+        </div>
+        <div class="buton-grubu">
+            <button onclick="tuvaliTemizle()" class="temizle-btn">Temizle!</button>
+            <!-- <div class="mail-kutucuk" id="mail-adresi">Miymintidergisi@gmail.co</div> -->
+            <button onclick="cizimiGonder()" class="gonder-btn">Gönder!</button>
+        </div>
+    </section>
+    <section id="basvuru" class="basvuru-alani">
+        <div class="basvuru-kart">
+            <div class="kalem-ikon">✍️</div>
+            <h2>Taze kan aranıyor.. o sen olabilir misin?</h2>
+            <p>Portfolyonu veya en iyi çizimlerini bizimle paylaş, mıymıntı ailemize katıl!</p>
+            <button onclick="mailKopyala()" class="basvuru-btn" id="basvuru-butonu">
+                Adresi Kopyala ve Gmail'e Git 🚀
+                </button>
+            </div>
+        </div>
+    </section>
+    <section id="satis" class="satis-alani">
+        <div class="satis-kart">
+            <div class="satis-noktasi">📍</div>
+            <h2>Mıymıntı Satış Noktaları</h2>
+            <h3>📍Ankara - Goril Çizgi Roman</h3>
+            <h3>📍Ankara - Ardıç Kitap Kafe</h3>            
+            <h3>📍İstanbul - Büyülü Dükkan</h3>            
+            <h3>📍Sivas - Aralık Oda Kafe<h3>                       
+            </div>
+              <div class="footer-sosyal">
+            <a href="https://www.instagram.com/miymintidergisi" target="_blank" class="instagram-footer">
+                <i class="fa-brands fa-instagram"></i> @miymintidergisi
+            </a>
+
+        </div>
+        </div>
+    </section>
+    <footer id="#" class="ana-footer">
+    <div class="footer-icerik">
+        <p>&copy; 2025-2026 Mıymıntı - Tüm Hakları Saklıdır.</p>
+        <div class="footer-karakter-vakti">
+            <div id="footer-balon" class="konusma-balonu-footer">
+                Sıkıldıkça uğra!
+            </div>
+            <div class="footer-karakter">
+                <span class="karakter-emoji">👀</span>
+            </div>
+        </div>
+    </div>
+</footer>
+    <div id="surpriz-karakter" class="gizli-karakter">
+        <div class="balon">Selam canım, nabeer!!</div>
+        <img src="dance.png" alt="Meraklı Karakter">
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
