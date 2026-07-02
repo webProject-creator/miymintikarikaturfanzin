@@ -88,7 +88,7 @@ html {
 }
 .sayi-no {
     position: absolute;
-    top: -10px;
+    top: -25px;
     left: -10px;
     background: var(--ana-renk);
     padding: 5px 15px;
@@ -99,8 +99,8 @@ html {
 /* Konuşma Balonu Efekti */
 .konusma-balonu {
     position: absolute;
-    top: -110px;
-    right: -120px;
+   top: -127px;
+    right: -100px;
     background: white;
     border: 3px solid black;
     padding: 15px;
