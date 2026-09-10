@@ -673,34 +673,24 @@ html {
     }
 }
 @media screen and (max-width: 768px) {
-    /* Ana taşıyıcıyı dikey hizala */
-    .kapak-container {
-        display: flex;
-        flex-direction: column; /* Üst üste diz */
-        align-items: center;    /* Ortala */
-        justify-content: flex-start;
-        margin-top: 30px;
-        width: 100%;
+.konusma-balonu {
+        position: relative; /* Sabit konumu iptal eder */
+        top: auto;          /* -127px değerini sıfırlar */
+        right: auto;        /* -100px değerini sıfırlar */
+        margin: 0 auto 10px auto; /* Üstte kalıp resimle arasına az boşluk koyar */
+        width: 150px;       /* Mobilde balonu hafif küçültür */
+        font-size: 0.85rem;  /* İçindeki yazıyı mobile uygun boyuta getirir */
+        transform: rotate(0deg); /* Mobilde düz durması okunurluğu artırır */
     }
 
-    /* Balon Ayarları */
-    .konusma-balonu {
-        display: block;
-        position: relative !important;
-        width: 20% !important; /* Yazı kadar yer kapla */
-        max-width: 150px !;             /* Yayılmasını kesin olarak engelle */
-        margin: 0 auto 15px auto !important; /* Altındaki resimle arayı aç */
-        background: #fff;
-        border: 3px solid #000;
-        border-radius: 15px;
-        padding: 12px 12px;
-        text-align: center;
-        z-index: 10;
-        transform: rotate(4deg); /* Hafif yamuk durması karikatür havası verir */
+    .kapak-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* Balon ile kapağı dikeyde aynı hizaya getirir */
     }
 
     /* Balonun Kuyruğu (Aşağı baksın) */
-    .konusma-balonu::after {
+    /* .konusma-balonu::after {
         content: '';
         position: absolute;
         bottom: -12px; 
@@ -709,7 +699,7 @@ html {
         border-width: 12px 8px 0;
         border-style: solid;
         border-color: #000 transparent transparent;
-    }
+    } */
 
     .konusma-balonu p {
         font-size: 12px;
@@ -717,16 +707,28 @@ html {
         line-height: 1.2;
         font-weight: bold;
     }
-
+    .dergi-kapak {
+    width: 100%;
+    max-width: 250px; /* Resimle aynı sınırı vererek sağ/sol boşlukları sıfırlar */
+    margin: 0 auto;
+    line-height: 0;          /* Yazı satır yüksekliği boşluğunu siler */
+    height: fit-content;      /* Kutuyu tam resim kadar genişletir */
+    box-sizing: border-box;
+    }
     /* Dergi Kapağı */
     .dergi-kapak img {
-        width: 65vw !important; /* Mobilde taşmasın */
-        height: auto !important;
-        max-width: 250px;
-        border: 2px solid #000;
-        display: block;
-        margin: 0 auto;
-    }
+    width: 100% !important; /* Ekran genişliğine göre değil, kendi kutusuna tam oturur */
+    height: auto !important;
+    max-width: 250px;       /* Maksimum genişlik sınırı */
+    border: 2px solid #000;
+    display: block;
+    margin: 0 auto;
+}
+.sayi-no {
+    display: block;
+    line-height: normal; /* Sayı yazısının okunmasını sağlar */
+    margin-bottom: 0;    /* Resimle aradaki boşluğu sıfırlar */
+}
 }
 @media screen and (max-width: 768px) {
     /* Başvuru kartının genel yapısını dikey yap */
