@@ -672,7 +672,7 @@ html {
         font-size: 1rem;
     }
 }
-@media screen and (max-width: 768px) {
+@media (max-width: 768px) {
     .konusma-balonu {
         position: relative; /* Sabit konumu iptal eder */
         top: auto;          /* -127px değerini sıfırlar */
