@@ -329,7 +329,7 @@ html {
     z-index: 2;
 }
 .not {
-     font-family: "DynaPuff", system-ui; /* El yazısı fontun */
+    font-family: "DynaPuff", system-ui; /* El yazısı fontun */
     background: #ffde00;
     padding: 2px 10px;
     position: absolute;
@@ -673,7 +673,7 @@ html {
     }
 }
 @media screen and (max-width: 768px) {
-.konusma-balonu {
+    .konusma-balonu {
         position: relative; /* Sabit konumu iptal eder */
         top: auto;          /* -127px değerini sıfırlar */
         right: auto;        /* -100px değerini sıfırlar */
@@ -708,27 +708,27 @@ html {
         font-weight: bold;
     }
     .dergi-kapak {
-    width: 100%;
-    max-width: 250px; /* Resimle aynı sınırı vererek sağ/sol boşlukları sıfırlar */
-    margin: 0 auto;
-    line-height: 0;          /* Yazı satır yüksekliği boşluğunu siler */
-    height: fit-content;      /* Kutuyu tam resim kadar genişletir */
-    box-sizing: border-box;
+        width: 100%;
+        max-width: 250px; /* Resimle aynı sınırı vererek sağ/sol boşlukları sıfırlar */
+        margin: 0 auto;
+        line-height: 0;          /* Yazı satır yüksekliği boşluğunu siler */
+        height: fit-content;      /* Kutuyu tam resim kadar genişletir */
+        box-sizing: border-box;
     }
     /* Dergi Kapağı */
     .dergi-kapak img {
-    width: 100% !important; /* Ekran genişliğine göre değil, kendi kutusuna tam oturur */
-    height: auto !important;
-    max-width: 250px;       /* Maksimum genişlik sınırı */
-    border: 2px solid #000;
-    display: block;
-    margin: 0 auto;
-}
-.sayi-no {
-    display: block;
-    line-height: normal; /* Sayı yazısının okunmasını sağlar */
-    margin-bottom: 0;    /* Resimle aradaki boşluğu sıfırlar */
-}
+        width: 100% !important; /* Ekran genişliğine göre değil, kendi kutusuna tam oturur */
+        height: auto !important;
+        max-width: 250px;       /* Maksimum genişlik sınırı */
+        border: 2px solid #000;
+        display: block;
+        margin: 0 auto;
+   }
+   .sayi-no {
+        display: block;
+        line-height: normal; /* Sayı yazısının okunmasını sağlar */
+        margin-bottom: 0;    /* Resimle aradaki boşluğu sıfırlar */
+   }
 }
 @media screen and (max-width: 768px) {
     /* Başvuru kartının genel yapısını dikey yap */
