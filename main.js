@@ -98,6 +98,35 @@ function mailKopyala() {
         }, 1500);
     });
 }
+const layer = document.getElementById('festiveLayer');
+const confettiColors = ['#FFD60A', '#FF8500', '#6C63FF', '#FFFFFF']; // Mıymıntı paleti
+
+// Kar taneleri
+for (let i = 0; i < 18; i++) {
+  const flake = document.createElement('span');
+  flake.className = 'particle snowflake';
+  flake.textContent = Math.random() > 0.5 ? '❄' : '•';
+  flake.style.left = `${Math.random() * 100}%`;
+  flake.style.setProperty('--size', `${8 + Math.random() * 10}px`);
+  flake.style.setProperty('--drift', `${(Math.random() - 0.5) * 60}px`);
+  flake.style.animationDuration = `${7 + Math.random() * 7}s`;
+  flake.style.animationDelay = `${Math.random() * -12}s`;
+  layer.appendChild(flake);
+}
+
+// Konfetiler
+for (let i = 0; i < 14; i++) {
+  const conf = document.createElement('span');
+  conf.className = 'particle confetti';
+  conf.style.left = `${Math.random() * 100}%`;
+  conf.style.setProperty('--w', `${4 + Math.random() * 4}px`);
+  conf.style.setProperty('--h', `${8 + Math.random() * 6}px`);
+  conf.style.setProperty('--color', confettiColors[Math.floor(Math.random() * confettiColors.length)]);
+  conf.style.setProperty('--drift', `${(Math.random() - 0.5) * 80}px`);
+  conf.style.animationDuration = `${6 + Math.random() * 6}s`;
+  conf.style.animationDelay = `${Math.random() * -10}s`;
+  layer.appendChild(conf);
+}
 
 // 5. SÜRPRİZ KARAKTER
 setTimeout(() => {
