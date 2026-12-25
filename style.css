@@ -13,6 +13,55 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: 90px; /* Navbar yüksekliğin kadar bir değer */
 }
+.festive-layer {
+  position: fixed; /* Sadece hero'da kalsın istersen: absolute */
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 5; /* Menü ve butonların z-index'i bundan büyük olsun (ör. 10) */
+}
+
+.particle {
+  position: absolute;
+  top: -20px;
+  opacity: 0.85;
+  animation: fall linear infinite;
+}
+
+/* Kar tanesi */
+.snowflake {
+  color: #ffffff;
+  font-size: var(--size, 14px);
+  text-shadow: 0 0 4px rgba(59, 43, 130, 0.35);
+}
+
+/* İnce konfeti şeritleri (sitenin renkleriyle uyumlu) */
+.confetti {
+  width: var(--w, 6px);
+  height: var(--h, 12px);
+  border-radius: 2px;
+  background-color: var(--color, #ffd60a);
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-20px) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateY(50vh) translateX(var(--drift, 20px)) rotate(180deg);
+  }
+  90% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(105vh) translateX(calc(var(--drift, 20px) * -0.5)) rotate(360deg);
+    opacity: 0;
+  }
+}
 /* Navbar Ayarları */
 .navbar {
     display: flex;
@@ -107,7 +156,7 @@ html {
     border-radius: 50%;
     width: 180px;
     text-align: center;
-    font-weight: bold;
+    font-weight: ;
     transform: rotate(7deg);
 }
 .konusma-balonu::after {
